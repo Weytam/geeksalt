@@ -1,0 +1,93 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Geek Salt</title><link rel="icon" href="3579.webp">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px Tahoma,Arial,sans-serif;color:#13162a;background:#518fea;min-height:100svh;display:grid;place-items:center;padding:30px 12px 72px}#sky,.wall{position:fixed;inset:0;width:100%;height:100%;z-index:-3;image-rendering:pixelated}.wall{background:center 45%/cover url(3472.webp);z-index:-2}#knight,.mage{position:fixed;bottom:9%;width:min(28vw,43vh);z-index:-1;image-rendering:pixelated}#knight{right:1%}.mage{left:3%;width:min(23vw,36vh);clip-path:polygon(26% 0,29% 1%,32% 7%,36% 19%,53% 21%,53% 22%,39% 25%,40% 29%,42% 31%,39% 31%,43% 32%,56% 37%,60% 43%,66% 33%,68% 32%,73% 33%,76% 35%,92% 37%,94% 39%,93% 51%,97% 54%,97% 58%,92% 62%,81% 65%,82% 73%,88% 79%,87% 82%,84% 83%,74% 81%,78% 79%,71% 75%,76% 67%,66% 68%,52% 80%,46% 84%,38% 84%,34% 88%,39% 94%,36% 98%,28% 98%,25% 94%,22% 86%,19% 84%,13% 86%,12% 83%,15% 76%,19% 70%,13% 70%,9% 76%,4% 75%,11% 66%,5% 63%,1% 59%,3% 55%,10% 51%,16% 50%,10% 46%,11% 41%,15% 37%,21% 34%,22% 30%,10% 30%,9% 28%,22% 20%,26% 14%)}
+main,button,nav a,.bar,.donate,aside{background:#d4d4d4;border:0;box-shadow:inset 2px 2px white,inset -2px -2px #191919,inset 4px 4px #eee,inset -4px -4px #818181}main{width:min(500px,100%);padding:5px;box-shadow:inset 2px 2px white,inset -2px -2px #191919,inset 4px 4px #eee,inset -4px -4px #818181,7px 8px #13254d55}header,.bar,button,nav a,.donate,.contact,.logo,.tray{display:flex;align-items:center}header{background:linear-gradient(90deg,navy,#1262bf 72%,#65b4df);color:white;padding:5px;gap:4px;font-weight:bold}header span{flex:1;margin-left:4px}button,a{cursor:pointer;font:inherit;color:inherit}button{justify-content:center;padding:7px 12px;font-weight:bold}header button{color:black;width:26px;height:25px;padding:0;font:bold 20px Arial}button:active,a:active,.tray,button.on{box-shadow:inset 2px 2px #777,inset -2px -2px white}section{padding:0 6% 16px}.logo{justify-content:center;gap:6%;padding:23px 0}.logo img{width:24%;border-radius:100%;border:3px solid white;outline:3px solid #252555;box-shadow:5px 6px #888}h1{margin:0;width:66%;font-size:0}h1 canvas{width:100%;image-rendering:pixelated}h2{display:flex;align-items:center;gap:12px;font-size:16px;margin:0 0 12px}h2:after,.contact:after{content:'';flex:1;border-top:1px solid gray;border-bottom:1px solid white}nav{display:grid;gap:9px}nav a,.donate{text-decoration:none;padding:12px 20px;gap:15px;font-size:20px;font-weight:bold;background:#e6e6e6}nav a:hover,button:hover{background:#f8f8ff}nav a:hover,.donate:hover{outline:1px dotted #222;outline-offset:-7px}small{margin-left:auto;color:#46475d;font:14px monospace}svg{width:34px;height:34px;filter:drop-shadow(2px 2px 0 #0003)}.donate{justify-content:center;background:#ffdd73;margin:15px 0 18px;font-size:18px}.donate:hover{background:#ffed9d}.contact{gap:10px;font-size:14px;font-weight:bold;margin-bottom:6px}.mail{color:navy}footer{font-size:12px;line-height:1.35;color:#40404b;margin-top:15px;border-top:1px solid #999;padding-top:10px}.bar{position:fixed;bottom:0;left:0;right:0;height:44px;padding:4px;gap:7px;box-shadow:inset 0 2px white}.bar button{height:36px;gap:7px}.bar img{width:21px}.bar svg,header svg{width:22px;height:22px}.tray{margin-left:auto;padding:6px 12px;gap:10px;font-size:14px}aside{position:fixed;left:4px;bottom:42px;width:230px;padding:6px}aside button{width:100%;justify-content:start;box-shadow:none;padding:12px}aside button:hover{background:navy;color:white}[hidden]{display:none!important}.big{width:min(600px,100%)}@media(max-width:850px){#knight,.mage{bottom:48px}body{padding:16px 10px 145px}nav a,.donate{font-size:17px;padding:11px 14px;gap:9px}small{font-size:12px}section{padding:0 4% 14px}.logo{padding:20px 0}.tray{padding:6px}.bar button{padding:6px 9px}}footer{font-size:14px}
+@media(max-width:440px){nav a{display:grid;grid-template-columns:34px 1fr;gap:3px 12px}nav svg{grid-row:1/3}nav small{margin:0;font-size:14px}}
+
+body{isolation:isolate;grid-template-columns:minmax(0,1fr)}
+body::before,body::after{content:"";position:fixed;inset:-29vh -8vw 0;pointer-events:none;z-index:-3;background: center 42% / cover url(3471.webp);mask-image:linear-gradient(black 22%,#000b 43%,transparent 69%)}
+body::after{background:center 45% / cover url(3470.webp);mix-blend-mode:screen;opacity:.46}
+#sky{z-index:-4}
+#knight{filter:drop-shadow(0 6px 3px #162d3540)}
+@media(max-width:850px){.mage{width:min(23vw,95px)}#knight{width:min(29vw,128px)}body{padding-bottom:182px}}
+
+body{padding-bottom:160px}
+.actions{position:fixed;bottom:48px;left:50%;transform:translateX(-50%);width:min(980px,calc(100% - 12px));display:grid;grid-template-columns:repeat(3,1fr);gap:6px;z-index:2;pointer-events:none}
+.actions a{pointer-events:auto;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;min-height:56px;text-decoration:none}
+.actions .donate{grid-column:2}
+.mail{flex-direction:column;background:#a5e5ff;color:#092c59;box-shadow:inset 2px 2px white,inset -2px -2px #191919,inset 4px 4px #dff7ff,inset -4px -4px #42728c}
+.mail span{font-size:14px;overflow-wrap:anywhere}
+.mail:hover{background:#caf2ff;outline:1px dotted navy;outline-offset:-7px}
+aside,.bar{z-index:3}
+@media(max-width:720px){
+.actions{grid-template-columns:1fr 1.15fr;max-width:510px}
+.actions .donate{grid-column:1;font-size:16px}
+.actions a{padding:7px;font-size:14px}
+.mail span{font-size:clamp(11px,3vw,14px)}
+}
+@media(orientation:landscape){
+body{padding:12px 10px 120px}
+main{width:min(100%,1050px)}
+main.big{width:min(100%,1220px)}
+section{padding:0 2% 12px}
+.logo{width:min(300px,50%);margin:auto;padding:12px 0}
+nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+nav a{font-size:17px;padding:10px 12px;gap:8px}
+nav svg{width:28px;height:28px;flex:none}
+nav small{font-size:13px}
+footer{margin-top:10px;padding-top:7px}
+}
+@media(orientation:landscape) and (max-width:960px){
+nav a{display:grid;grid-template-columns:26px 1fr;gap:1px 7px;padding:7px 10px;font-size:16px}
+nav svg{grid-row:1/3;width:26px;height:26px}
+nav small{margin:0;font:13px Arial}
+}
+@media(orientation:landscape) and (max-width:610px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(orientation:landscape) and (max-height:530px){
+.logo{width:165px;padding:7px 0}
+h2{margin-bottom:5px;font-size:14px}
+nav{gap:4px}
+body{padding-top:4px}
+}
+</style>
+<canvas id="sky"></canvas><div class="wall" hidden></div><canvas class="mage" width="510" height="730"></canvas><canvas id="knight" width="400" height="368"></canvas>
+<svg style="display:none"><symbol id="pc" viewBox="0 0 24 24"><path stroke="black" fill="#ccc" d="M3 1H21V17H14V19H23V23H1V19H10V17H3Z"/><path fill="#017b91" stroke="white" d="M5 3H19V14H5Z"/><path stroke="black" d="M15 21h6"/></symbol></svg>
+<main><header><svg><use href="#pc"/></svg><span>GeekSalt.exe</span><button aria-label="Свернуть" onclick="toggle()">−</button><button aria-label="Изменить размер" onclick="panel.classList.toggle('big')">□</button><button aria-label="Закрыть" onclick="toggle()">×</button></header>
+<section><div class="logo"><img src="3579.webp" alt="Аватар Geek Salt"><h1>Geek Salt<canvas id="titleArt" width="51" height="10"></canvas></h1></div>
+<h2>Мои каналы</h2>
+<nav>
+<a target="_blank" rel="noopener" href="https://t.me/Geek_Salt"><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#179fdf"/><path fill="white" d="M4 15L27 6 22 26 14 20 24 10 11 18Z"/></svg><span>Telegram</span><small>@Geek_Salt</small></a>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/@GeekSalt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#f00"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">▶</text></svg><span>YouTube</span><small>@GeekSalt</small></a>
+<a target="_blank" rel="noopener" href="https://www.tiktok.com/@geeksalt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#111"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">♪</text></svg><span>TikTok</span><small>@geeksalt</small></a>
+<a target="_blank" rel="noopener" href="https://www.instagram.com/geek.salt/"><svg aria-hidden="true" viewBox="0 0 32 32"><linearGradient id="ig" x2=".4" y2="1"><stop stop-color="#6f35de"/><stop offset=".6" stop-color="#f12269"/><stop offset="1" stop-color="orange"/></linearGradient><rect width="32" height="32" rx="8" fill="url(#ig)"/><g stroke="white" fill="none" stroke-width="2.5"><rect x="5" y="5" width="22" height="22" rx="6"/><circle cx="16" cy="16" r="5"/></g><circle cx="23" cy="9" r="1.6" fill="white"/></svg><span>Instagram*</span><small>@geek.salt</small></a>
+<a target="_blank" rel="noopener" href="https://www.threads.com/@geek.salt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="9"/><path fill="none" stroke="white" stroke-width="2.2" d="M25 12C23 1 5 1 6 17S26 29 25 20C24 13 11 13 11 19S21 23 20 15Q19 8 12 12"/></svg><span>Threads*</span><small>@geek.salt</small></a>
+<a target="_blank" rel="noopener" href="https://x.com/Geek_Salt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#111"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">𝕏</text></svg><span>X</span><small>@Geek_Salt</small></a>
+<a target="_blank" rel="noopener" href="https://vk.ru/id1088265222"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#07f"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 16px Arial">VK</text></svg><span>ВКонтакте</span><small>Личный профиль</small></a>
+<a target="_blank" rel="noopener" href="https://vk.ru/club244179163"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#07f"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 16px Arial">VK</text></svg><span>ВКонтакте</span><small>Сообщество</small></a>
+<a target="_blank" rel="noopener" href="https://vkvideo.ru/@club244179163"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#07f"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">▶</text></svg><span>VK Видео</span><small>Канал Geek Salt</small></a>
+<a target="_blank" rel="noopener" href="https://dzen.ru/id/6b171c82e190b251754aa746"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#222"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">✦</text></svg><span>Дзен</span><small>Канал Geek Salt</small></a>
+<a target="_blank" rel="noopener" href="https://pikabu.ru/@GeekSalt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#66ae39"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 22px Arial">П</text></svg><span>Пикабу</span><small>@GeekSalt</small></a>
+<a target="_blank" rel="noopener" href="https://dtf.ru/id3577814"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#165694"/><text x="16" y="23" text-anchor="middle" fill="white" style="font:bold 16px Arial">dtf</text></svg><span>DTF</span><small>Блог Geek Salt</small></a>
+</nav>
+<div class="actions"><a class="donate" href="https://www.tbank-online.com/rm/r_mGmJMQVutB.qsxxCtUcRP/Pqv2A34408" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" style="width:28px;height:28px"><path fill="#f43154" stroke="#351329" d="M1 4H3V2H7V4H9V2H13V4H15V8H13V10H11V12H9V14H7V12H5V10H3V8H1Z"/><path fill="white" d="M3 4H6V5H4V7H3Z"/></svg>Поддержать автора ;)</a>
+<a class="mail" href="mailto:geeksaltsvyaz@gmail.com"><b>Сотрудничество</b><span>geeksaltsvyaz@gmail.com</span></a></div>
+<footer>* Instagram и Threads принадлежат Meta Platforms Inc. Суд признал деятельность компании по реализации Facebook и Instagram экстремистской и запретил её на территории РФ.</footer></section></main>
+<aside hidden><button onclick="panel.hidden=false;sync()">Открыть Geek Salt</button><button onclick="document.querySelector('.wall').toggleAttribute('hidden')">Сменить обои</button><button onclick="change()">Сменить рыцаря</button></aside>
+<div class="bar"><button id="start"><svg viewBox="0 0 22 22"><path fill="red" d="M2 3L10 1V10L2 12Z"/><path fill="green" d="M11 1L20 3V12L11 10Z"/><path fill="blue" d="M2 13L10 11V19L2 21Z"/><path fill="#ffcc00" d="M11 11L20 13V21L11 19Z"/></svg>Пуск</button><button id="task" class="on" onclick="toggle()"><img src="3579.webp" alt="">GeekSalt.exe</button><div class="tray"><svg><use href="#pc"/></svg><time></time></div></div>
+<script>
+const $=s=>document.querySelector(s),panel=$('main'),menu=$('aside')
+function sync(){$('#task').classList.toggle('on',!panel.hidden)}
+function toggle(){panel.hidden=!panel.hidden;sync()}
+document.onclick=e=>menu.hidden=e.target.closest('#start')?!menu.hidden:true
+document.onkeydown=e=>{if(e.key==='Escape')menu.hidden=true}
+function clock(){$('time').textContent=new Date().toLocaleTimeString('ru',{hour:'2-digit',minute:'2-digit'})}clock();setInterval(clock,10000)
+let t=$('#titleArt').getContext('2d')
+let glyphs=[[14,17,16,23,17,17,14],[0,0,14,17,31,16,15],[0,0,14,17,31,16,15],[16,16,18,20,24,20,18],[15,16,16,14,1,1,30],[0,0,14,1,15,17,15],[6,2,2,2,2,2,7],[4,4,15,4,4,4,3]]
+for(let d of [1,0])glyphs.forEach((g,i)=>g.forEach((v,y)=>{t.fillStyle=d?'#90909c':i<4?'#11132c':'#153db0';for(let j=0;j<5;j++)if(v&(16>>j))t.fillRect(i*6+j+d+(i>=4?3:0),y+d+1,1,1)}))
+let m=new Image;m.onload=()=>$('.mage').getContext('2d').drawImage(m,377.6,122.88,326.4,467.2,0,0,510,730);m.src='3575.webp'
+let n=0;function change(){let id=3474+n;let a=new Image;a.onload=()=>{let c=$('#knight').getContext('2d');c.drawImage(a,0,0,400,368);let p=c.getImageData(0,0,400,368),v=p.data;for(let i=0;i<v.length;i+=4)if(Math.min(v[i],v[i+1],v[i+2])>(id===3474?202:210)||id===3477&&Math.max(v[i],v[i+1],v[i+2])<16)v[i+3]=0;c.putImageData(p,0,0);c.clearRect(397,0,3,368)};a.src=id+'.webp';n=(n+1)%4}change()
+function paint(){let b=$('#sky'),w=b.width=Math.ceil(innerWidth/3),h=b.height=Math.ceil(innerHeight/3),c=b.getContext('2d'),g=c.createLinearGradient(0,0,0,h*.8);g.addColorStop(0,'#2362da');g.addColorStop(1,'#a8e8ff');c.fillStyle=g;c.fillRect(0,0,w,h);let s=74,r=()=> (s=s*16807%2147483647)/2147483647;
+for(let i=0;i<18;i++){let x=r()*w,y=(.23+r()*.33)*h,a=8+r()*20;for(let k=0;k<2;k++){c.fillStyle=k?'#fff':'#cce8ff';for(let j=-a;j<a;j++){let l=Math.round(Math.sqrt(a*a-j*j)*(.38+.12*Math.cos(j*.32)+.03*r()));c.fillRect(Math.floor(x+j),Math.floor(y-l)-k*2,1,l+Math.floor(l*.25))}}}
+for(let k=0;k<3;k++)for(let x=0;x<w;x++){let y=Math.round(h*(.62+.105*k+.067*Math.sin(x/w*6+k*2.7)));for(let j=y;j<h;j++){let l=(j-y)/h;c.fillStyle='hsl('+(86+k*5+l*60)+' 68% '+(58-k*4-l*85+r()*5)+'%)';c.fillRect(x,j,1,1)}}
+}paint();onresize=paint
+</script></html>
